@@ -1,5 +1,10 @@
 # Catalog Coding Standards
 
+## Naming
+
+* Callbacks should be named either `onAction` or `handleAction`
+* Booleans are named as adjective `opened`, `hidden`. Exception is `open`: `<M.Dialog open/>`
+
 ## Rules
 
 ### Code formatting
